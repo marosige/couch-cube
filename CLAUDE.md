@@ -1,10 +1,10 @@
 # Couch Cube – notes for Claude
 
 Native macOS (AppKit, Apple Silicon, macOS 13+) app that turns a Mac into a couch gaming console.
-The owner is not a developer and communicates in Hungarian: answer in Hungarian, explain choices in
-plain words, and make technical decisions (including versioning) yourself.
+Make technical decisions (including versioning) yourself.
 Keep every reply very short: a few lines, results only, no long explanations.
-Merge your own PRs yourself once CI is green; the owner does not review them.
+Work on one feature branch per version, named `claude/<version>` (the Screenshots workflow runs on `claude/**`).
+Do not open pull requests. Merge the branch into `main` only when the owner tells you to.
 
 ## Layout
 
