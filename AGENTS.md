@@ -16,8 +16,12 @@ These rules apply to every AI coding agent working in this repository (`CLAUDE.m
 - **Commits:** Conventional Commits, `type(scope): imperative summary`, at most 72 characters. Types:
   `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`; `!` marks a breaking change.
   Keep commits small and focused; explain the *why* in the body when it is not obvious.
+- **Scope:** change only what the request needs. Do not refactor code outside the request. If something
+  else is worth improving, suggest it and ask; touch it only with the owner's permission.
+- **Bugs:** first write a test that reproduces the bug, then fix it. For UI-only fixes say how you verified it.
+- **UI work:** read `DESIGN.md` first and update it with the change.
 - **Never:** force-push `main` or rewrite published history, create tags or edit releases by hand (CI does it),
-  commit secrets or build output, or add third-party Python packages (the code and tests use the standard
+  commit secrets or build output (no tokens, keys or personal data in the repo, logs or screenshots), or add third-party Python packages (the code and tests use the standard
   library only).
 
 ## Layout
