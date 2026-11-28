@@ -2,7 +2,8 @@ name: Checks
 on: [push, pull_request]
 jobs:
   backend:
-    runs-on: ubuntu-latest
+    # Pinned: setup-python has no 3.9 build for newer ubuntu-latest images.
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         # 3.13 is the Python bundled in the app (config/runtime.json);
